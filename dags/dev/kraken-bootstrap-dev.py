@@ -13,7 +13,7 @@ with DAG(
 ):
     DockerOperator(
         task_id="run_job",
-        image='ghcr.io/userwhocode/kraken-bootstrap@sha256:3ea8e8a477448c58e06dd70a70adcf6fe0b6db3f39edd718cb20f4fb7b773806',
+        image='ghcr.io/userwhocode/kraken-bootstrap@sha256:b6d5831f536b028b3c33d23e90a4c480581b80acb84032cb34a720a17cb5193e',
         execution_timeout=timedelta(minutes=30),
         mount_tmp_dir=False,
         auto_remove="success",
